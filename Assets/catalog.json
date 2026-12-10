@@ -1,0 +1,4724 @@
+{
+  "models": [
+    {
+      "name": "MacBook Pro (14-inch, M6)",
+      "ids": [
+        "Mac18,1"
+      ],
+      "url": "https://support.apple.com/en-us/148300",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1964",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 1000 nits (на улице)",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Масса": "1.55 kg",
+        "Батарея": "72.4 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "1 TB / 2 TB / 4 TB",
+        "Память": "16 GB / 24 GB / 32 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Чипы": "M6",
+        "Год": "2026",
+        "Интернет по Wi-Fi (Apple)": "до 16 h",
+        "Видео (Apple)": "до 24 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M6",
+          "cpu": 12,
+          "gpu": 12,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 153,
+            "24": 170,
+            "32": 170
+          },
+          "single": 3977,
+          "ghz": 4.8,
+          "benchmarkDevice": "MacBook Pro (14-inch, M6)",
+          "multi": 21751,
+          "metal": 90629
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)",
+      "ids": [
+        "Mac17,11",
+        "Mac17,13"
+      ],
+      "url": "https://support.apple.com/en-us/148301",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1986",
+        "Плотность": "254 ppi",
+        "Панель": "PROLED XDR",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "1000 nits (длительно) · 2000 nits (пик HDR)",
+        "Высота": "1.50 cm",
+        "Ширина": "31.08 cm",
+        "Глубина": "21.63 cm",
+        "Батарея": "72.6 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "1 TB / 2 TB / 4 TB / 8 TB / 16 TB",
+        "Память": "24 GB / 48 GB / 64 GB / 36 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "10,000,000:1",
+        "ProMotion": "10–120 Hz",
+        "Масса": "M5 Pro · 1.38 kg / M5 Max · 1.40 kg",
+        "Чипы": "M5 Pro / M5 Max",
+        "Год": "2026",
+        "Интернет по Wi-Fi (Apple)": "до 13 h / до 14 h",
+        "Видео (Apple)": "до 20 h / до 22 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 5 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M5 Pro",
+          "cpu": 15,
+          "gpu": 16,
+          "memory": [
+            24,
+            48
+          ],
+          "bandwidth": {
+            "24": 307,
+            "48": 307
+          },
+          "single": 3674,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch PROLED XDR, 2026)",
+          "multi": 29512,
+          "metal": 125542
+        },
+        {
+          "name": "M5 Pro",
+          "cpu": 18,
+          "gpu": 20,
+          "memory": [
+            24,
+            48,
+            64
+          ],
+          "bandwidth": {
+            "24": 307,
+            "48": 307,
+            "64": 307
+          },
+          "single": 3686,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch PROLED XDR, 2026)",
+          "multi": 33452,
+          "metal": 136003
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 32,
+          "memory": [
+            36
+          ],
+          "bandwidth": {
+            "36": 460
+          },
+          "single": 3666,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch PROLED XDR, 2026)",
+          "multi": 34154,
+          "metal": 195085
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 614,
+            "64": 614,
+            "128": 614
+          },
+          "single": 3666,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch PROLED XDR, 2026)",
+          "multi": 34154,
+          "metal": 237520
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)",
+      "ids": [
+        "Mac17,10",
+        "Mac17,12"
+      ],
+      "url": "https://support.apple.com/en-us/148302",
+      "fields": {
+        "Диагональ": "16.3″",
+        "Разрешение": "3472 × 2266",
+        "Плотность": "254 ppi",
+        "Панель": "PROLED XDR",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "1000 nits (длительно) · 2000 nits (пик HDR)",
+        "Высота": "1.60 cm",
+        "Ширина": "35.55 cm",
+        "Глубина": "24.42 cm",
+        "Батарея": "100 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "1 TB / 2 TB / 4 TB / 8 TB / 16 TB",
+        "Память": "24 GB / 48 GB / 64 GB / 36 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "10,000,000:1",
+        "ProMotion": "10–120 Hz",
+        "Масса": "M5 Pro · 1.82 kg / M5 Max · 1.84 kg",
+        "Чипы": "M5 Pro / M5 Max",
+        "Год": "2026"
+      },
+      "configurations": [
+        {
+          "name": "M5 Pro",
+          "cpu": 18,
+          "gpu": 20,
+          "memory": [
+            24,
+            48,
+            64
+          ],
+          "bandwidth": {
+            "24": 307,
+            "48": 307,
+            "64": 307
+          },
+          "single": 3675,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (16-inch PROLED XDR, 2026)",
+          "multi": 33221,
+          "metal": 136330
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 32,
+          "memory": [
+            36
+          ],
+          "bandwidth": {
+            "36": 460
+          },
+          "single": 3716,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (16-inch PROLED XDR, 2026)",
+          "multi": 34858,
+          "metal": 194672
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 614,
+            "64": 614,
+            "128": 614
+          },
+          "single": 3716,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (16-inch PROLED XDR, 2026)",
+          "multi": 34858,
+          "metal": 240327
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, M5 Pro or M5 Max)",
+      "ids": [
+        "Mac17,7",
+        "Mac17,9"
+      ],
+      "url": "https://support.apple.com/en-us/126318",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1964",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 1000 nits (на улице)",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Батарея": "72.4 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "24 GB / 36 GB / 48 GB / 64 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M5 Pro · 1.60 kg / M5 Max · 1.62 kg",
+        "Чипы": "M5 Pro / M5 Max",
+        "Год": "2026",
+        "Интернет по Wi-Fi (Apple)": "до 13 h / до 14 h",
+        "Видео (Apple)": "до 20 h / до 22 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 5 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M5 Pro",
+          "cpu": 15,
+          "gpu": 16,
+          "memory": [
+            24,
+            48
+          ],
+          "bandwidth": {
+            "24": 307,
+            "48": 307
+          },
+          "single": 3680,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2026)",
+          "multi": 29537,
+          "metal": 125238
+        },
+        {
+          "name": "M5 Pro",
+          "cpu": 18,
+          "gpu": 20,
+          "memory": [
+            24,
+            48,
+            64
+          ],
+          "bandwidth": {
+            "24": 307,
+            "48": 307,
+            "64": 307
+          },
+          "single": 3678,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2026)",
+          "multi": 33475,
+          "metal": 135915
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 32,
+          "memory": [
+            36
+          ],
+          "bandwidth": {
+            "36": 460
+          },
+          "single": 3693,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2026)",
+          "multi": 34559,
+          "metal": 194765
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 614,
+            "64": 614,
+            "128": 614
+          },
+          "single": 3693,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2026)",
+          "multi": 34559,
+          "metal": 237136
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (16-inch, M5 Pro or M5 Max)",
+      "ids": [
+        "Mac17,6",
+        "Mac17,8"
+      ],
+      "url": "https://support.apple.com/en-us/126319",
+      "fields": {
+        "Диагональ": "16.2″",
+        "Разрешение": "3456 × 2234",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 1000 nits (на улице)",
+        "Высота": "1.68 cm",
+        "Ширина": "35.57 cm",
+        "Глубина": "24.81 cm",
+        "Батарея": "100 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "24 GB / 36 GB / 48 GB / 64 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M5 Pro · 2.14 kg / M5 Max · 2.15 kg",
+        "Чипы": "M5 Pro / M5 Max",
+        "Год": "2026",
+        "Интернет по Wi-Fi (Apple)": "до 16 h / до 17 h",
+        "Видео (Apple)": "до 22 h / до 24 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 5 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M5 Pro",
+          "cpu": 18,
+          "gpu": 20,
+          "memory": [
+            24,
+            48,
+            64
+          ],
+          "bandwidth": {
+            "24": 307,
+            "48": 307,
+            "64": 307
+          },
+          "single": 3692,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2026)",
+          "multi": 33568,
+          "metal": 136363
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 32,
+          "memory": [
+            36
+          ],
+          "bandwidth": {
+            "36": 460
+          },
+          "single": 3720,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2026)",
+          "multi": 34967,
+          "metal": 193928
+        },
+        {
+          "name": "M5 Max",
+          "cpu": 18,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 614,
+            "64": 614,
+            "128": 614
+          },
+          "single": 3720,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2026)",
+          "multi": 34967,
+          "metal": 239289
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, M5)",
+      "ids": [
+        "Mac17,2"
+      ],
+      "url": "https://support.apple.com/en-ie/125405",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1,000 nits (длительно) · 1,600 nits (пик HDR) · 1,000 nits (на улице)",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Масса": "1.55 kg",
+        "Батарея": "72.4 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB",
+        "Память": "16 GB / 24 GB / 32 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Разрешение": "3024 × 1964",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Чипы": "M5",
+        "Год": "2025",
+        "Интернет по Wi-Fi (Apple)": "до 16 h",
+        "Видео (Apple)": "до 24 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M5",
+          "cpu": 10,
+          "gpu": 10,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 153,
+            "24": 153,
+            "32": 153
+          },
+          "single": 3649,
+          "ghz": 4.6,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2025)",
+          "multi": 17922,
+          "metal": 72863
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, 2024)",
+      "ids": [
+        "Mac16,1"
+      ],
+      "url": "https://support.apple.com/en-us/121552",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1964",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 1000 nits (на улице)",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Масса": "1.55 kg",
+        "Батарея": "72.4 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "512 GB / 1 TB / 2 TB",
+        "Память": "16 GB / 24 GB / 32 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Чипы": "M4",
+        "Год": "2024",
+        "Интернет по Wi-Fi (Apple)": "до 16 h",
+        "Видео (Apple)": "до 24 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M4",
+          "cpu": 10,
+          "gpu": 10,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 120,
+            "24": 120,
+            "32": 120
+          },
+          "single": 3245,
+          "ghz": 4.4,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2024)",
+          "multi": 15174,
+          "metal": 53375
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, 2024)",
+      "ids": [
+        "Mac16,6",
+        "Mac16,8"
+      ],
+      "url": "https://support.apple.com/en-us/121553",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1964",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 1000 nits (на улице)",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Батарея": "72.4 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "24 GB / 36 GB / 48 GB / 64 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M4 Pro · 1.60 kg / M4 Max · 1.62 kg",
+        "Чипы": "M4 Pro / M4 Max",
+        "Год": "2024",
+        "Интернет по Wi-Fi (Apple)": "до 13 h / до 14 h",
+        "Видео (Apple)": "до 18 h / до 22 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 5 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M4 Pro",
+          "cpu": 12,
+          "gpu": 16,
+          "memory": [
+            24,
+            48
+          ],
+          "bandwidth": {
+            "24": 273,
+            "48": 273
+          },
+          "single": 3330,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2024)",
+          "multi": 21664,
+          "metal": 102833
+        },
+        {
+          "name": "M4 Pro",
+          "cpu": 14,
+          "gpu": 20,
+          "memory": [
+            24,
+            48
+          ],
+          "bandwidth": {
+            "24": 273,
+            "48": 273
+          },
+          "single": 3344,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2024)",
+          "multi": 24750,
+          "metal": 114604
+        },
+        {
+          "name": "M4 Max",
+          "cpu": 14,
+          "gpu": 32,
+          "memory": [
+            36
+          ],
+          "bandwidth": {
+            "36": 410
+          },
+          "single": 3349,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2024)",
+          "multi": 25350,
+          "metal": 170750
+        },
+        {
+          "name": "M4 Max",
+          "cpu": 16,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 546,
+            "64": 546,
+            "128": 546
+          },
+          "single": 3352,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2024)",
+          "multi": 28673,
+          "metal": 207223
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (16-inch, 2024)",
+      "ids": [
+        "Mac16,7",
+        "Mac16,5"
+      ],
+      "url": "https://support.apple.com/en-us/121554",
+      "fields": {
+        "Диагональ": "16.2″",
+        "Разрешение": "3456 × 2234",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 1000 nits (на улице)",
+        "Высота": "1.68 cm",
+        "Ширина": "35.57 cm",
+        "Глубина": "24.81 cm",
+        "Батарея": "100 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "24 GB / 36 GB / 48 GB / 64 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M4 Pro · 2.14 kg / M4 Max · 2.15 kg",
+        "Чипы": "M4 Pro / M4 Max",
+        "Год": "2024"
+      },
+      "configurations": [
+        {
+          "name": "M4 Pro",
+          "cpu": 14,
+          "gpu": 20,
+          "memory": [
+            24,
+            48
+          ],
+          "bandwidth": {
+            "24": 273,
+            "48": 273
+          },
+          "single": 3370,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2024)",
+          "multi": 24783,
+          "metal": 115334
+        },
+        {
+          "name": "M4 Max",
+          "cpu": 14,
+          "gpu": 32,
+          "memory": [
+            36
+          ],
+          "bandwidth": {
+            "36": 410
+          },
+          "single": 3411,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2024)",
+          "multi": 25477,
+          "metal": 169110
+        },
+        {
+          "name": "M4 Max",
+          "cpu": 16,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 546,
+            "64": 546,
+            "128": 546
+          },
+          "single": 3386,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2024)",
+          "multi": 28461,
+          "metal": 206077
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, Nov 2023)",
+      "ids": [
+        "Mac15,3"
+      ],
+      "url": "https://support.apple.com/en-us/117735",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1964",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 600 nits",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Масса": "1.55 kg",
+        "Батарея": "70 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "512 GB / 1 TB / 2 TB",
+        "Память": "8 GB / 16 GB / 24 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Чипы": "M3",
+        "Год": "2023",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 22 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt / USB 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M3",
+          "cpu": 8,
+          "gpu": 10,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          },
+          "single": 2775,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (14-inch, Nov 2023)",
+          "multi": 11520,
+          "metal": 47744
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, Nov 2023)",
+      "ids": [
+        "Mac15,6",
+        "Mac15,8",
+        "Mac15,10"
+      ],
+      "url": "https://support.apple.com/en-ca/117736",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1964",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 600 nits",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Батарея": "72.4 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "18 GB / 36 GB / 96 GB / 48 GB / 64 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M3 Pro · 1.61 kg / M3 Max · 1.62 kg",
+        "Чипы": "M3 Pro / M3 Max",
+        "Год": "2023"
+      },
+      "configurations": [
+        {
+          "name": "M3 Pro",
+          "cpu": 11,
+          "gpu": 14,
+          "memory": [
+            18,
+            36
+          ],
+          "bandwidth": {
+            "18": 150,
+            "36": 150
+          },
+          "single": 2804,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (14-inch, Nov 2023)",
+          "multi": 15272,
+          "metal": 70204
+        },
+        {
+          "name": "M3 Pro",
+          "cpu": 12,
+          "gpu": 18,
+          "memory": [
+            18,
+            36
+          ],
+          "bandwidth": {
+            "18": 150,
+            "36": 150
+          },
+          "single": 2800,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (14-inch, Nov 2023)",
+          "multi": 16666,
+          "metal": 77192
+        },
+        {
+          "name": "M3 Max",
+          "cpu": 14,
+          "gpu": 30,
+          "memory": [
+            36,
+            96
+          ],
+          "bandwidth": {
+            "36": 300,
+            "96": 300
+          },
+          "single": 2814,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (14-inch, Nov 2023)",
+          "multi": 22201,
+          "metal": 132542
+        },
+        {
+          "name": "M3 Max",
+          "cpu": 16,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 400,
+            "64": 400,
+            "128": 400
+          },
+          "single": 2800,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (14-inch, Nov 2023)",
+          "multi": 24575,
+          "metal": 165113
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (16-inch, Nov 2023)",
+      "ids": [
+        "Mac15,7",
+        "Mac15,9",
+        "Mac15,11"
+      ],
+      "url": "https://support.apple.com/en-us/117737",
+      "fields": {
+        "Диагональ": "16.2″",
+        "Разрешение": "3456 × 2234",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 600 nits",
+        "Высота": "1.68 cm",
+        "Ширина": "35.57 cm",
+        "Глубина": "24.81 cm",
+        "Батарея": "100 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "18 GB / 36 GB / 96 GB / 48 GB / 64 GB / 128 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M3 Pro · 2.14 kg / M3 Max · 2.16 kg",
+        "Чипы": "M3 Pro / M3 Max",
+        "Год": "2023",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 22 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M3 Pro",
+          "cpu": 12,
+          "gpu": 18,
+          "memory": [
+            18,
+            36
+          ],
+          "bandwidth": {
+            "18": 150,
+            "36": 150
+          },
+          "single": 2818,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (16-inch, Nov 2023)",
+          "multi": 16948,
+          "metal": 76894
+        },
+        {
+          "name": "M3 Max",
+          "cpu": 14,
+          "gpu": 30,
+          "memory": [
+            36,
+            96
+          ],
+          "bandwidth": {
+            "36": 300,
+            "96": 300
+          },
+          "single": 2823,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (16-inch, Nov 2023)",
+          "multi": 22061,
+          "metal": 131794
+        },
+        {
+          "name": "M3 Max",
+          "cpu": 16,
+          "gpu": 40,
+          "memory": [
+            48,
+            64,
+            128
+          ],
+          "bandwidth": {
+            "48": 400,
+            "64": 400,
+            "128": 400
+          },
+          "single": 2825,
+          "ghz": 4.1,
+          "benchmarkDevice": "MacBook Pro (16-inch, Nov 2023)",
+          "multi": 24733,
+          "metal": 166662
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, 2023)",
+      "ids": [
+        "Mac14,5",
+        "Mac14,9"
+      ],
+      "url": "https://support.apple.com/en-sg/111340",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1,000 nits (длительно) · 1,600 nits (пик HDR) · 500 nits",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Батарея": "70 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "16 GB / 32 GB / 64 GB / 96 GB",
+        "Масса": "M2 Pro · 1.60 kg / M2 Max · 1.63 kg",
+        "Разрешение": "3024 × 1964",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Контрастность": "1 000 000:1",
+        "Фиксированные частоты": "47.95, 48, 50, 59.94, 60 Hz",
+        "Чипы": "M2 Pro / M2 Max",
+        "Год": "2023"
+      },
+      "configurations": [
+        {
+          "name": "M2 Pro",
+          "cpu": 10,
+          "gpu": 16,
+          "memory": [
+            16,
+            32
+          ],
+          "bandwidth": {
+            "16": 200,
+            "32": 200
+          },
+          "single": 2399,
+          "ghz": 3.5,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2023)",
+          "multi": 13689,
+          "metal": 74302
+        },
+        {
+          "name": "M2 Pro",
+          "cpu": 12,
+          "gpu": 19,
+          "memory": [
+            16,
+            32
+          ],
+          "bandwidth": {
+            "16": 200,
+            "32": 200
+          },
+          "single": 2421,
+          "ghz": 3.5,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2023)",
+          "multi": 16579,
+          "metal": 82857
+        },
+        {
+          "name": "M2 Max",
+          "cpu": 12,
+          "gpu": 30,
+          "memory": [
+            32,
+            64
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400
+          }
+        },
+        {
+          "name": "M2 Max",
+          "cpu": 12,
+          "gpu": 38,
+          "memory": [
+            32,
+            64,
+            96
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400,
+            "96": 400
+          }
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (16-inch, 2023)",
+      "ids": [
+        "Mac14,6",
+        "Mac14,10"
+      ],
+      "url": "https://support.apple.com/en-ie/111838",
+      "fields": {
+        "Диагональ": "16.2″",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1,000 nits (длительно) · 1,600 nits (пик HDR) · 500 nits",
+        "Ширина": "35.57 cm",
+        "Глубина": "24.81 cm",
+        "Батарея": "100 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "16 GB / 32 GB / 64 GB / 96 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Разрешение": "3456 × 2234",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M2 Pro · 2.15 kg / M2 Max · 2.16 kg",
+        "Чипы": "M2 Pro / M2 Max",
+        "Год": "2023"
+      },
+      "configurations": [
+        {
+          "name": "M2 Pro",
+          "cpu": 12,
+          "gpu": 19,
+          "memory": [
+            16,
+            32
+          ],
+          "bandwidth": {
+            "16": 200,
+            "32": 200
+          },
+          "single": 2422,
+          "ghz": 3.5,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2023)",
+          "multi": 16394,
+          "metal": 82763
+        },
+        {
+          "name": "M2 Max",
+          "cpu": 12,
+          "gpu": 30,
+          "memory": [
+            32,
+            64
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400
+          },
+          "single": 2490,
+          "ghz": 3.7,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2023)",
+          "multi": 17010
+        },
+        {
+          "name": "M2 Max",
+          "cpu": 12,
+          "gpu": 38,
+          "memory": [
+            32,
+            64,
+            96
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400,
+            "96": 400
+          },
+          "single": 2490,
+          "ghz": 3.7,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2023)",
+          "multi": 17010,
+          "metal": 139645
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (13-inch, M2, 2022)",
+      "ids": [
+        "Mac14,7"
+      ],
+      "url": "https://support.apple.com/en-us/111869",
+      "fields": {
+        "Диагональ": "13.3″",
+        "Разрешение": "2560 × 1600",
+        "Плотность": "227 ppi",
+        "Панель": "Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.56 cm",
+        "Ширина": "30.41 cm",
+        "Глубина": "21.24 cm",
+        "Масса": "1.4 kg",
+        "Батарея": "58.2 Wh",
+        "Камера": "720p FaceTime HD",
+        "Динамики": "Стереодинамики",
+        "Микрофон": "Массив из 3 микрофонов",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "8 GB / 16 GB / 24 GB",
+        "Чипы": "M2",
+        "Год": "2022",
+        "Интернет по Wi-Fi (Apple)": "до 17 h",
+        "Видео (Apple)": "до 20 h",
+        "Разъёмы (по Apple)": "Thunderbolt / USB 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M2",
+          "cpu": 8,
+          "gpu": 10,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          },
+          "single": 2363,
+          "ghz": 3.5,
+          "benchmarkDevice": "MacBook Pro (13-inch, 2022)",
+          "multi": 9640,
+          "metal": 43104
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (14-inch, 2021)",
+      "ids": [
+        "MacBookPro18,3",
+        "MacBookPro18,4"
+      ],
+      "url": "https://support.apple.com/en-us/111902",
+      "fields": {
+        "Диагональ": "14.2″",
+        "Разрешение": "3024 × 1964",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 500 nits",
+        "Высота": "1.55 cm",
+        "Ширина": "31.26 cm",
+        "Глубина": "22.12 cm",
+        "Масса": "1.6 kg",
+        "Батарея": "70 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "16 GB / 32 GB / 64 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Чипы": "M1 Pro / M1 Max",
+        "Год": "2021",
+        "Интернет по Wi-Fi (Apple)": "до 11 h",
+        "Видео (Apple)": "до 17 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M1 Pro",
+          "cpu": 8,
+          "gpu": 14,
+          "memory": [
+            16,
+            32
+          ],
+          "bandwidth": {
+            "16": 200,
+            "32": 200
+          },
+          "single": 2191,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2021)",
+          "multi": 11194
+        },
+        {
+          "name": "M1 Pro",
+          "cpu": 10,
+          "gpu": 14,
+          "memory": [
+            16,
+            32
+          ],
+          "bandwidth": {
+            "16": 200,
+            "32": 200
+          },
+          "single": 2205,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2021)",
+          "multi": 13940
+        },
+        {
+          "name": "M1 Pro",
+          "cpu": 10,
+          "gpu": 16,
+          "memory": [
+            16,
+            32
+          ],
+          "bandwidth": {
+            "16": 200,
+            "32": 200
+          },
+          "single": 2205,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2021)",
+          "multi": 13940
+        },
+        {
+          "name": "M1 Max",
+          "cpu": 10,
+          "gpu": 24,
+          "memory": [
+            32,
+            64
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400
+          },
+          "single": 2214,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2021)",
+          "multi": 14101
+        },
+        {
+          "name": "M1 Max",
+          "cpu": 10,
+          "gpu": 32,
+          "memory": [
+            32,
+            64
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400
+          },
+          "single": 2214,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (14-inch, 2021)",
+          "multi": 14101
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (16-inch, 2021)",
+      "ids": [
+        "MacBookPro18,1",
+        "MacBookPro18,2"
+      ],
+      "url": "https://support.apple.com/en-us/111901",
+      "fields": {
+        "Диагональ": "16.2″",
+        "Разрешение": "3456 × 2234",
+        "Плотность": "254 ppi",
+        "Панель": "Liquid Retina XDR",
+        "Цвет": "P3 · True Tone",
+        "ProMotion": "120 Hz",
+        "Яркость": "1000 nits (длительно) · 1600 nits (пик HDR) · 500 nits",
+        "Высота": "1.68 cm",
+        "Ширина": "35.57 cm",
+        "Глубина": "24.81 cm",
+        "Батарея": "100 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB / 8 TB",
+        "Память": "16 GB / 32 GB / 64 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Фиксированные частоты": "47.95 Hz, 48.00 Hz, 50.00 Hz, 59.94 Hz, 60.00 Hz",
+        "Контрастность": "1,000,000:1",
+        "Масса": "M1 Pro · 2.1 kg / M1 Max · 2.2 kg",
+        "Чипы": "M1 Pro / M1 Max",
+        "Год": "2021",
+        "Интернет по Wi-Fi (Apple)": "до 14 h",
+        "Видео (Apple)": "до 21 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · HDMI · SDXC · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M1 Pro",
+          "cpu": 10,
+          "gpu": 16,
+          "memory": [
+            16,
+            32
+          ],
+          "bandwidth": {
+            "16": 200,
+            "32": 200
+          }
+        },
+        {
+          "name": "M1 Max",
+          "cpu": 10,
+          "gpu": 24,
+          "memory": [
+            32,
+            64
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400
+          },
+          "single": 2215,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2021)",
+          "multi": 14149
+        },
+        {
+          "name": "M1 Max",
+          "cpu": 10,
+          "gpu": 32,
+          "memory": [
+            32,
+            64
+          ],
+          "bandwidth": {
+            "32": 400,
+            "64": 400
+          },
+          "single": 2215,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (16-inch, 2021)",
+          "multi": 14149
+        }
+      ]
+    },
+    {
+      "name": "MacBook Pro (13-inch, M1, 2020)",
+      "ids": [
+        "MacBookPro17,1"
+      ],
+      "url": "https://support.apple.com/en-us/111893",
+      "fields": {
+        "Диагональ": "13.3″",
+        "Разрешение": "2560 × 1600",
+        "Плотность": "227 ppi",
+        "Панель": "Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.56 cm",
+        "Ширина": "30.41 cm",
+        "Глубина": "21.24 cm",
+        "Масса": "1.4 kg",
+        "Батарея": "58.2 Wh",
+        "Камера": "720p FaceTime HD",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "8 GB / 16 GB",
+        "Динамики": "Стереодинамики",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Чипы": "M1",
+        "Год": "2020",
+        "Интернет по Wi-Fi (Apple)": "до 17 h",
+        "Видео (Apple)": "до 20 h",
+        "Разъёмы (по Apple)": "Thunderbolt / USB 4"
+      },
+      "configurations": [
+        {
+          "name": "M1",
+          "cpu": 8,
+          "gpu": 8,
+          "memory": [
+            8,
+            16
+          ],
+          "bandwidth": {
+            "8": 68.3,
+            "16": 68.3
+          },
+          "single": 2170,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Pro (13-inch Late 2020)",
+          "multi": 8353,
+          "metal": 28274
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (15-inch, M5)",
+      "ids": [
+        "Mac17,4"
+      ],
+      "url": "https://support.apple.com/en-us/126321",
+      "fields": {
+        "Диагональ": "15.3″",
+        "Разрешение": "2880 × 1864",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.15 cm",
+        "Ширина": "34.04 cm",
+        "Глубина": "23.76 cm",
+        "Масса": "1.51 kg",
+        "Батарея": "66.5 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB",
+        "Память": "16 GB / 24 GB / 32 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Чипы": "M5",
+        "Год": "2026",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 18 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M5",
+          "cpu": 10,
+          "gpu": 10,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 153,
+            "24": 153,
+            "32": 153
+          },
+          "single": 3579,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Air (15-inch, 2026)",
+          "multi": 17070,
+          "metal": 71141
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (13-inch, M5)",
+      "ids": [
+        "Mac17,3"
+      ],
+      "url": "https://support.apple.com/en-us/126320",
+      "fields": {
+        "Диагональ": "13.6″",
+        "Разрешение": "2560 × 1664",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.13 cm",
+        "Ширина": "30.41 cm",
+        "Глубина": "21.5 cm",
+        "Масса": "1.23 kg",
+        "Батарея": "53.8 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "512 GB / 1 TB / 2 TB / 4 TB",
+        "Память": "16 GB / 24 GB / 32 GB",
+        "Динамики": "4 динамика",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Чипы": "M5",
+        "Год": "2026",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 18 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M5",
+          "cpu": 10,
+          "gpu": 8,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 153,
+            "24": 153,
+            "32": 153
+          },
+          "single": 3579,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Air (13-inch, 2026)",
+          "multi": 17058,
+          "metal": 65614
+        },
+        {
+          "name": "M5",
+          "cpu": 10,
+          "gpu": 10,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 153,
+            "24": 153,
+            "32": 153
+          },
+          "single": 3579,
+          "ghz": 4.5,
+          "benchmarkDevice": "MacBook Air (13-inch, 2026)",
+          "multi": 17058,
+          "metal": 70709
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (15-inch, M4, 2025)",
+      "ids": [
+        "Mac16,13"
+      ],
+      "url": "https://support.apple.com/en-us/122210",
+      "fields": {
+        "Диагональ": "15.3″",
+        "Разрешение": "2880 × 1864",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.15 cm",
+        "Ширина": "34.04 cm",
+        "Глубина": "23.76 cm",
+        "Масса": "1.51 kg",
+        "Батарея": "66.5 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "16 GB / 24 GB / 32 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Чипы": "M4",
+        "Год": "2025"
+      },
+      "configurations": [
+        {
+          "name": "M4",
+          "cpu": 10,
+          "gpu": 10,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 120,
+            "24": 120,
+            "32": 120
+          },
+          "single": 3211,
+          "ghz": 4.4,
+          "benchmarkDevice": "MacBook Air (15-inch, 2025)",
+          "multi": 15047,
+          "metal": 52333
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (13-inch, M4, 2025)",
+      "ids": [
+        "Mac16,12"
+      ],
+      "url": "https://support.apple.com/en-us/122209",
+      "fields": {
+        "Диагональ": "13.6″",
+        "Разрешение": "2560 × 1664",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.13 cm",
+        "Ширина": "30.41 cm",
+        "Глубина": "21.5 cm",
+        "Масса": "1.24 kg",
+        "Батарея": "53.8 Wh",
+        "Камера": "12MP Center Stage",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "16 GB / 24 GB / 32 GB",
+        "Динамики": "4 динамика",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Чипы": "M4",
+        "Год": "2025",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 18 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · Thunderbolt 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M4",
+          "cpu": 10,
+          "gpu": 8,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 120,
+            "24": 120,
+            "32": 120
+          },
+          "single": 3206,
+          "ghz": 4.4,
+          "benchmarkDevice": "MacBook Air (13-inch, 2025)",
+          "multi": 15035,
+          "metal": 47706
+        },
+        {
+          "name": "M4",
+          "cpu": 10,
+          "gpu": 10,
+          "memory": [
+            16,
+            24,
+            32
+          ],
+          "bandwidth": {
+            "16": 120,
+            "24": 120,
+            "32": 120
+          },
+          "single": 3206,
+          "ghz": 4.4,
+          "benchmarkDevice": "MacBook Air (13-inch, 2025)",
+          "multi": 15035,
+          "metal": 52800
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (15-inch, M3, 2024)",
+      "ids": [
+        "Mac15,13"
+      ],
+      "url": "https://support.apple.com/en-us/118552",
+      "fields": {
+        "Диагональ": "15.3″",
+        "Разрешение": "2880 × 1864",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.15 cm",
+        "Ширина": "34.04 cm",
+        "Глубина": "23.76 cm",
+        "Масса": "1.51 kg",
+        "Батарея": "66.5 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "16 GB / 24 GB / 8 GB",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Чипы": "M3",
+        "Год": "2024",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 18 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · Thunderbolt / USB 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M3",
+          "cpu": 8,
+          "gpu": 10,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          }
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (13-inch, M3, 2024)",
+      "ids": [
+        "Mac15,12"
+      ],
+      "url": "https://support.apple.com/en-gb/118551",
+      "fields": {
+        "Диагональ": "13.6″",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.13 cm",
+        "Ширина": "30.41 cm",
+        "Глубина": "21.5 cm",
+        "Масса": "1.24 kg",
+        "Батарея": "52.6 Wh",
+        "Камера": "1080p FaceTime HD",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "16 GB / 24 GB / 8 GB",
+        "Динамики": "4 динамика",
+        "Микрофон": "Массив из 3 микрофонов",
+        "Разрешение": "2560 × 1664",
+        "Чипы": "M3",
+        "Год": "2024"
+      },
+      "configurations": [
+        {
+          "name": "M3",
+          "cpu": 8,
+          "gpu": 8,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          }
+        },
+        {
+          "name": "M3",
+          "cpu": 8,
+          "gpu": 10,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          }
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (15-inch, M2, 2023)",
+      "ids": [
+        "Mac14,15"
+      ],
+      "url": "https://support.apple.com/en-asia/111346",
+      "fields": {
+        "Диагональ": "15.3″",
+        "Разрешение": "2880 × 1864",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.15 cm",
+        "Ширина": "34.04 cm",
+        "Глубина": "23.76 cm",
+        "Масса": "1.51 kg",
+        "Батарея": "66.5 Wh",
+        "Камера": "1080p FaceTime HD",
+        "Динамики": "6 динамиков",
+        "Микрофон": "Массив из 3 микрофонов",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "16 GB / 24 GB / 8 GB",
+        "Чипы": "M2",
+        "Год": "2023"
+      },
+      "configurations": [
+        {
+          "name": "M2",
+          "cpu": 8,
+          "gpu": 10,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          },
+          "single": 2347,
+          "ghz": 3.5,
+          "benchmarkDevice": "MacBook Air (15-inch, 2023)",
+          "multi": 9568,
+          "metal": 42808
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (M2, 2022)",
+      "ids": [
+        "Mac14,2"
+      ],
+      "url": "https://support.apple.com/en-us/111867",
+      "fields": {
+        "Диагональ": "13.6″",
+        "Разрешение": "2560 × 1664",
+        "Плотность": "224 ppi",
+        "Панель": "Liquid Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "500 nits",
+        "Высота": "1.13 cm",
+        "Ширина": "30.41 cm",
+        "Глубина": "21.5 cm",
+        "Масса": "1.24 kg",
+        "Батарея": "52.6 Wh",
+        "Камера": "1080p FaceTime HD",
+        "Динамики": "4 динамика",
+        "Микрофон": "Массив из 3 микрофонов",
+        "SSD": "256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "16 GB / 24 GB / 8 GB",
+        "Чипы": "M2",
+        "Год": "2022",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 18 h",
+        "Разъёмы (по Apple)": "MagSafe 3 · Thunderbolt / USB 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M2",
+          "cpu": 8,
+          "gpu": 8,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          },
+          "single": 2349,
+          "ghz": 3.5,
+          "benchmarkDevice": "MacBook Air (2022)",
+          "multi": 9665
+        },
+        {
+          "name": "M2",
+          "cpu": 8,
+          "gpu": 10,
+          "memory": [
+            8,
+            16,
+            24
+          ],
+          "bandwidth": {
+            "8": 100,
+            "16": 100,
+            "24": 100
+          },
+          "single": 2349,
+          "ghz": 3.5,
+          "benchmarkDevice": "MacBook Air (2022)",
+          "multi": 9665
+        }
+      ]
+    },
+    {
+      "name": "MacBook Air (M1, 2020)",
+      "ids": [
+        "MacBookAir10,1"
+      ],
+      "url": "https://support.apple.com/en-us/111883",
+      "fields": {
+        "Диагональ": "13.3″",
+        "Разрешение": "2560 × 1600",
+        "Плотность": "227 ppi",
+        "Панель": "Retina",
+        "Цвет": "P3 · True Tone",
+        "Яркость": "400 nits",
+        "Высота": "0.41–1.61 cm",
+        "Ширина": "30.41 cm",
+        "Глубина": "21.24 cm",
+        "Масса": "1.29 kg",
+        "Батарея": "49.9 Wh",
+        "Камера": "720p FaceTime HD",
+        "Динамики": "Стереодинамики",
+        "Микрофон": "Массив из 3 микрофонов",
+        "SSD": "128 GB / 256 GB / 512 GB / 1 TB / 2 TB",
+        "Память": "8 GB / 16 GB",
+        "Чипы": "M1",
+        "Год": "2020",
+        "Интернет по Wi-Fi (Apple)": "до 15 h",
+        "Видео (Apple)": "до 18 h",
+        "Разъёмы (по Apple)": "Thunderbolt / USB 4 · 3.5 mm"
+      },
+      "configurations": [
+        {
+          "name": "M1",
+          "cpu": 8,
+          "gpu": 7,
+          "memory": [
+            8,
+            16
+          ],
+          "bandwidth": {
+            "8": 68.3,
+            "16": 68.3
+          },
+          "single": 2164,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Air (Late 2020)",
+          "multi": 8216,
+          "metal": 26858
+        },
+        {
+          "name": "M1",
+          "cpu": 8,
+          "gpu": 8,
+          "memory": [
+            8,
+            16
+          ],
+          "bandwidth": {
+            "8": 68.3,
+            "16": 68.3
+          },
+          "single": 2164,
+          "ghz": 3.2,
+          "benchmarkDevice": "MacBook Air (Late 2020)",
+          "multi": 8216,
+          "metal": 28175
+        }
+      ]
+    }
+  ],
+  "chips": [
+    {
+      "name": "M1",
+      "cpu": 8,
+      "gpu": 7,
+      "ghz": 3.2,
+      "score": 2164,
+      "device": "MacBook Air (Late 2020)",
+      "multi": 8216
+    },
+    {
+      "name": "M1",
+      "cpu": 8,
+      "gpu": 8,
+      "ghz": 3.2,
+      "score": 2164,
+      "device": "MacBook Air (Late 2020)",
+      "multi": 8216
+    },
+    {
+      "name": "M1 Pro",
+      "cpu": 8,
+      "gpu": 14,
+      "ghz": 3.2,
+      "score": 2191,
+      "device": "MacBook Pro (14-inch, 2021)",
+      "multi": 11194
+    },
+    {
+      "name": "M1 Pro",
+      "cpu": 10,
+      "gpu": 14,
+      "ghz": 3.2,
+      "score": 2205,
+      "device": "MacBook Pro (14-inch, 2021)",
+      "multi": 13940
+    },
+    {
+      "name": "M1 Pro",
+      "cpu": 10,
+      "gpu": 16,
+      "ghz": 3.2,
+      "score": 2205,
+      "device": "MacBook Pro (14-inch, 2021)",
+      "multi": 13940
+    },
+    {
+      "name": "M1 Max",
+      "cpu": 10,
+      "gpu": 24,
+      "ghz": 3.2,
+      "score": 2231,
+      "device": "Mac Studio",
+      "multi": 14323
+    },
+    {
+      "name": "M1 Max",
+      "cpu": 10,
+      "gpu": 32,
+      "ghz": 3.2,
+      "score": 2231,
+      "device": "Mac Studio",
+      "multi": 14323
+    },
+    {
+      "name": "M1 Ultra",
+      "cpu": 20,
+      "gpu": 48,
+      "ghz": 3.2,
+      "score": 2220,
+      "device": "Mac Studio",
+      "multi": 23511
+    },
+    {
+      "name": "M1 Ultra",
+      "cpu": 20,
+      "gpu": 64,
+      "ghz": 3.2,
+      "score": 2220,
+      "device": "Mac Studio",
+      "multi": 23511
+    },
+    {
+      "name": "M2",
+      "cpu": 8,
+      "gpu": 8,
+      "ghz": 3.5,
+      "score": 2363,
+      "device": "MacBook Pro (13-inch, 2022)",
+      "multi": 9640
+    },
+    {
+      "name": "M2",
+      "cpu": 8,
+      "gpu": 10,
+      "ghz": 3.5,
+      "score": 2347,
+      "device": "MacBook Air (15-inch, 2023)",
+      "multi": 9568
+    },
+    {
+      "name": "M2 Pro",
+      "cpu": 10,
+      "gpu": 16,
+      "ghz": 3.5,
+      "score": 2399,
+      "device": "MacBook Pro (14-inch, 2023)",
+      "multi": 13689
+    },
+    {
+      "name": "M2 Pro",
+      "cpu": 12,
+      "gpu": 19,
+      "ghz": 3.5,
+      "score": 2422,
+      "device": "MacBook Pro (16-inch, 2023)",
+      "multi": 16394
+    },
+    {
+      "name": "M2 Max",
+      "cpu": 12,
+      "gpu": 30,
+      "ghz": 3.7,
+      "score": 2490,
+      "device": "MacBook Pro (16-inch, 2023)",
+      "multi": 17010
+    },
+    {
+      "name": "M2 Max",
+      "cpu": 12,
+      "gpu": 38,
+      "ghz": 3.7,
+      "score": 2490,
+      "device": "MacBook Pro (16-inch, 2023)",
+      "multi": 17010
+    },
+    {
+      "name": "M2 Ultra",
+      "cpu": 24,
+      "gpu": 60,
+      "ghz": 3.7,
+      "score": 2582,
+      "device": "Mac Pro (2023)",
+      "multi": 28760
+    },
+    {
+      "name": "M2 Ultra",
+      "cpu": 24,
+      "gpu": 76,
+      "ghz": 3.7,
+      "score": 2582,
+      "device": "Mac Pro (2023)",
+      "multi": 28760
+    },
+    {
+      "name": "M3",
+      "cpu": 8,
+      "gpu": 8,
+      "ghz": 4.1,
+      "score": 2753,
+      "device": "iMac (24-inch, 2023)",
+      "multi": 11659
+    },
+    {
+      "name": "M3",
+      "cpu": 8,
+      "gpu": 10,
+      "ghz": 4.1,
+      "score": 2775,
+      "device": "MacBook Pro (14-inch, Nov 2023)",
+      "multi": 11520
+    },
+    {
+      "name": "M3 Pro",
+      "cpu": 11,
+      "gpu": 14,
+      "ghz": 4.1,
+      "score": 2804,
+      "device": "MacBook Pro (14-inch, Nov 2023)",
+      "multi": 15272
+    },
+    {
+      "name": "M3 Pro",
+      "cpu": 12,
+      "gpu": 18,
+      "ghz": 4.1,
+      "score": 2818,
+      "device": "MacBook Pro (16-inch, Nov 2023)",
+      "multi": 16948
+    },
+    {
+      "name": "M3 Max",
+      "cpu": 14,
+      "gpu": 30,
+      "ghz": 4.1,
+      "score": 2823,
+      "device": "MacBook Pro (16-inch, Nov 2023)",
+      "multi": 22061
+    },
+    {
+      "name": "M3 Max",
+      "cpu": 16,
+      "gpu": 40,
+      "ghz": 4.1,
+      "score": 2825,
+      "device": "MacBook Pro (16-inch, Nov 2023)",
+      "multi": 24733
+    },
+    {
+      "name": "M3 Ultra",
+      "cpu": 28,
+      "gpu": 60,
+      "ghz": 4,
+      "score": 2923,
+      "device": "Mac Studio (2025)",
+      "multi": 35338
+    },
+    {
+      "name": "M3 Ultra",
+      "cpu": 32,
+      "gpu": 80,
+      "ghz": 4,
+      "score": 2919,
+      "device": "Mac Studio (2025)",
+      "multi": 39178
+    },
+    {
+      "name": "M4",
+      "cpu": 8,
+      "gpu": 8,
+      "ghz": 4.4,
+      "score": 3177,
+      "device": "iMac (24-inch, 2024)",
+      "multi": 13360
+    },
+    {
+      "name": "M4",
+      "cpu": 10,
+      "gpu": 8,
+      "ghz": 4.4,
+      "score": 3206,
+      "device": "MacBook Air (13-inch, 2025)",
+      "multi": 15035
+    },
+    {
+      "name": "M4",
+      "cpu": 10,
+      "gpu": 10,
+      "ghz": 4.4,
+      "score": 3245,
+      "device": "MacBook Pro (14-inch, 2024)",
+      "multi": 15174
+    },
+    {
+      "name": "M4 Pro",
+      "cpu": 12,
+      "gpu": 16,
+      "ghz": 4.5,
+      "score": 3330,
+      "device": "MacBook Pro (14-inch, 2024)",
+      "multi": 21664
+    },
+    {
+      "name": "M4 Pro",
+      "cpu": 14,
+      "gpu": 20,
+      "ghz": 4.5,
+      "score": 3370,
+      "device": "MacBook Pro (16-inch, 2024)",
+      "multi": 24783
+    },
+    {
+      "name": "M4 Max",
+      "cpu": 14,
+      "gpu": 32,
+      "ghz": 4.5,
+      "score": 3411,
+      "device": "MacBook Pro (16-inch, 2024)",
+      "multi": 25477
+    },
+    {
+      "name": "M4 Max",
+      "cpu": 16,
+      "gpu": 40,
+      "ghz": 4.5,
+      "score": 3386,
+      "device": "MacBook Pro (16-inch, 2024)",
+      "multi": 28461
+    },
+    {
+      "name": "M5",
+      "cpu": 10,
+      "gpu": 8,
+      "ghz": 4.5,
+      "score": 3579,
+      "device": "MacBook Air (13-inch, 2026)",
+      "multi": 17058
+    },
+    {
+      "name": "M5",
+      "cpu": 10,
+      "gpu": 10,
+      "ghz": 4.6,
+      "score": 3649,
+      "device": "MacBook Pro (14-inch, 2025)",
+      "multi": 17922
+    },
+    {
+      "name": "M5 Pro",
+      "cpu": 15,
+      "gpu": 16,
+      "ghz": 4.6,
+      "score": 3680,
+      "device": "MacBook Pro (14-inch, 2026)",
+      "multi": 29537
+    },
+    {
+      "name": "M5 Pro",
+      "cpu": 18,
+      "gpu": 20,
+      "ghz": 4.6,
+      "score": 3692,
+      "device": "MacBook Pro (16-inch, 2026)",
+      "multi": 33568
+    },
+    {
+      "name": "M5 Max",
+      "cpu": 18,
+      "gpu": 32,
+      "ghz": 4.6,
+      "score": 3720,
+      "device": "MacBook Pro (16-inch, 2026)",
+      "multi": 34967
+    },
+    {
+      "name": "M5 Max",
+      "cpu": 18,
+      "gpu": 40,
+      "ghz": 4.6,
+      "score": 3720,
+      "device": "MacBook Pro (16-inch, 2026)",
+      "multi": 34967
+    },
+    {
+      "name": "M5 Ultra",
+      "cpu": 30,
+      "gpu": 64,
+      "ghz": 4.6,
+      "score": 3704,
+      "device": "Mac Studio (2026)",
+      "multi": 47037
+    },
+    {
+      "name": "M5 Ultra",
+      "cpu": 36,
+      "gpu": 80,
+      "ghz": 4.6,
+      "score": 3724,
+      "device": "Mac Studio (2026)",
+      "multi": 51761
+    },
+    {
+      "name": "M6",
+      "cpu": 10,
+      "gpu": 10,
+      "ghz": 4.6,
+      "score": 3910,
+      "device": "iMac (24-inch, 2026)",
+      "multi": 18452
+    },
+    {
+      "name": "M6",
+      "cpu": 12,
+      "gpu": 12,
+      "ghz": 4.8,
+      "score": 3977,
+      "device": "MacBook Pro (14-inch, M6)",
+      "multi": 21751
+    },
+    {
+      "name": "M2",
+      "cpu": 8,
+      "gpu": 9,
+      "device": "iPad",
+      "url": "https://support.apple.com/119894"
+    },
+    {
+      "name": "M3",
+      "cpu": 8,
+      "gpu": 9,
+      "device": "iPad",
+      "url": "https://support.apple.com/122241"
+    },
+    {
+      "name": "M4",
+      "cpu": 8,
+      "gpu": 9,
+      "device": "iPad",
+      "url": "https://support.apple.com/126471"
+    },
+    {
+      "name": "M4",
+      "cpu": 9,
+      "gpu": 10,
+      "device": "iPad",
+      "url": "https://support.apple.com/119891"
+    },
+    {
+      "name": "M5",
+      "cpu": 9,
+      "gpu": 10,
+      "device": "iPad",
+      "url": "https://support.apple.com/125406"
+    }
+  ],
+  "cpuPeers": [
+    {
+      "name": "Intel Core i5-14500T",
+      "score": 2167
+    },
+    {
+      "name": "Intel Core i7-12700KF",
+      "score": 2181
+    },
+    {
+      "name": "Intel Core i7-13700T",
+      "score": 2206
+    },
+    {
+      "name": "Intel Core i9-11900K",
+      "score": 2236
+    },
+    {
+      "name": "AMD Ryzen 7 7745HX",
+      "score": 2364
+    },
+    {
+      "name": "AMD Ryzen AI Max+ 388",
+      "score": 2348
+    },
+    {
+      "name": "Intel Core i7-14700",
+      "score": 2400
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9955WX",
+      "score": 2421
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7980X",
+      "score": 2494
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7970X",
+      "score": 2580
+    },
+    {
+      "name": "Intel Core Ultra 5 250K Plus",
+      "score": 2753
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9985WX s",
+      "score": 2772
+    },
+    {
+      "name": "AMD Ryzen 9 9900X3D",
+      "score": 2804
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9970X",
+      "score": 2826
+    },
+    {
+      "name": "AMD Ryzen 5 9600X",
+      "score": 2921
+    },
+    {
+      "name": "AMD Ryzen 9 9950X3D2",
+      "score": 3163
+    },
+    {
+      "name": "AMD Ryzen 9 9900X",
+      "score": 3022
+    },
+    {
+      "name": "AMD Ryzen 7 9700X",
+      "score": 3007
+    },
+    {
+      "name": "AMD Ryzen 7 9800X3D",
+      "score": 2965
+    },
+    {
+      "name": "Intel Core Ultra 7 270K Plus",
+      "score": 2926
+    },
+    {
+      "name": "Intel Core i9-14900KS",
+      "score": 2909
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9980X",
+      "score": 2904
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9960X",
+      "score": 2876
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9975WX",
+      "score": 2861
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9965WX",
+      "score": 2835
+    },
+    {
+      "name": "Intel Core i9-13900KS",
+      "score": 2810
+    },
+    {
+      "name": "Intel Core Ultra 9 285K",
+      "score": 2806
+    },
+    {
+      "name": "Intel Core Ultra 7 265KF",
+      "score": 2758
+    },
+    {
+      "name": "Intel Core Ultra 7 265K",
+      "score": 2739
+    },
+    {
+      "name": "AMD Ryzen 5 9600",
+      "score": 2719
+    },
+    {
+      "name": "Intel Core i9-14900KF",
+      "score": 2670
+    },
+    {
+      "name": "Intel Core i9-14900K",
+      "score": 2658
+    },
+    {
+      "name": "AMD Ryzen 9 7950X",
+      "score": 2616
+    },
+    {
+      "name": "Intel Core i7-14700KF",
+      "score": 2613
+    },
+    {
+      "name": "Intel Core i9-13900K",
+      "score": 2612
+    },
+    {
+      "name": "AMD Ryzen 9 7900X",
+      "score": 2608
+    },
+    {
+      "name": "AMD Ryzen 5 7600X",
+      "score": 2593
+    },
+    {
+      "name": "Intel Core i7-14700K",
+      "score": 2579
+    },
+    {
+      "name": "Intel Core i9-14900F",
+      "score": 2576
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9995WX",
+      "score": 2571
+    },
+    {
+      "name": "AMD Ryzen 9 7900",
+      "score": 2542
+    },
+    {
+      "name": "AMD Ryzen 9 7950X3D",
+      "score": 2536
+    },
+    {
+      "name": "AMD Ryzen 9 7900X3D",
+      "score": 2524
+    },
+    {
+      "name": "Intel Core i9-13900F",
+      "score": 2524
+    },
+    {
+      "name": "AMD Ryzen AI Max PRO 390",
+      "score": 2520
+    },
+    {
+      "name": "AMD Ryzen 7 7700",
+      "score": 2511
+    },
+    {
+      "name": "AMD Ryzen 7 7700X",
+      "score": 2510
+    },
+    {
+      "name": "Intel Core i5-14600K",
+      "score": 2510
+    },
+    {
+      "name": "Intel Core i9-13900KF",
+      "score": 2509
+    },
+    {
+      "name": "Intel Core i9-12900KS",
+      "score": 2498
+    },
+    {
+      "name": "AMD Ryzen AI Max+ 392",
+      "score": 2483
+    },
+    {
+      "name": "Intel Core i7-13700K",
+      "score": 2476
+    },
+    {
+      "name": "AMD Ryzen 5 7600",
+      "score": 2472
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7995WX",
+      "score": 2471
+    },
+    {
+      "name": "Intel Core i7-13700KF",
+      "score": 2456
+    },
+    {
+      "name": "Intel Core i5-14600KF",
+      "score": 2448
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7960X",
+      "score": 2447
+    },
+    {
+      "name": "AMD Ryzen AI Max+ 395",
+      "score": 2442
+    },
+    {
+      "name": "AMD Ryzen 7 7800X3D",
+      "score": 2436
+    },
+    {
+      "name": "Intel Core Ultra 9 275HX",
+      "score": 2434
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7945WX",
+      "score": 2425
+    },
+    {
+      "name": "AMD Ryzen 9 7945HX3D",
+      "score": 2417
+    },
+    {
+      "name": "Intel Core i5-14600",
+      "score": 2415
+    },
+    {
+      "name": "AMD Ryzen 9 7945HX",
+      "score": 2411
+    },
+    {
+      "name": "AMD Ryzen AI 9 HX 375",
+      "score": 2407
+    },
+    {
+      "name": "AMD Ryzen AI Max PRO 380",
+      "score": 2395
+    },
+    {
+      "name": "AMD Ryzen 5 7500F",
+      "score": 2391
+    },
+    {
+      "name": "AMD Ryzen 9 7845HX",
+      "score": 2386
+    },
+    {
+      "name": "Intel Core i5-13600K",
+      "score": 2375
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7975WX",
+      "score": 2374
+    },
+    {
+      "name": "Intel Core i9-14900",
+      "score": 2365
+    },
+    {
+      "name": "Intel Core i5-14600T",
+      "score": 2362
+    },
+    {
+      "name": "AMD Ryzen AI 9 HX 370",
+      "score": 2357
+    },
+    {
+      "name": "Intel Core i5-13600KF",
+      "score": 2355
+    },
+    {
+      "name": "AMD Ryzen AI Max+ PRO 395",
+      "score": 2349
+    },
+    {
+      "name": "AMD Ryzen AI Max 385",
+      "score": 2340
+    },
+    {
+      "name": "AMD Ryzen 7 8700F",
+      "score": 2326
+    },
+    {
+      "name": "Intel Core i7-14700F",
+      "score": 2321
+    },
+    {
+      "name": "Intel Core i5-13600",
+      "score": 2312
+    },
+    {
+      "name": "Intel Core i7-13700",
+      "score": 2311
+    },
+    {
+      "name": "Intel Core i9-13900",
+      "score": 2301
+    },
+    {
+      "name": "Intel Core i9-14900HX",
+      "score": 2294
+    },
+    {
+      "name": "AMD Ryzen AI Max 390",
+      "score": 2288
+    },
+    {
+      "name": "AMD Ryzen 7 8700G",
+      "score": 2270
+    },
+    {
+      "name": "Intel Core i9-12900KF",
+      "score": 2267
+    },
+    {
+      "name": "Intel Core i9-12900K",
+      "score": 2265
+    },
+    {
+      "name": "Intel Core i7-12700K",
+      "score": 2259
+    },
+    {
+      "name": "Intel Core Ultra 7 255H",
+      "score": 2248
+    },
+    {
+      "name": "Intel Core i5-12600K",
+      "score": 2247
+    },
+    {
+      "name": "Intel Core Ultra 9 285H",
+      "score": 2247
+    },
+    {
+      "name": "Intel Core i7-13700F",
+      "score": 2244
+    },
+    {
+      "name": "AMD Ryzen AI 9 365",
+      "score": 2203
+    },
+    {
+      "name": "Intel Core i5-13500",
+      "score": 2174
+    },
+    {
+      "name": "Intel Core i9-12900F",
+      "score": 2169
+    },
+    {
+      "name": "Intel Core i7-14700HX",
+      "score": 2153
+    },
+    {
+      "name": "Intel Core i5-12600KF",
+      "score": 2146
+    },
+    {
+      "name": "Intel Core Ultra 7 268V",
+      "score": 2141
+    },
+    {
+      "name": "Intel Core i5-13500E",
+      "score": 2134
+    },
+    {
+      "name": "Intel Core i7-14650HX",
+      "score": 2129
+    },
+    {
+      "name": "AMD Ryzen AI 5 340 w/ Radeon 840M",
+      "score": 2122
+    },
+    {
+      "name": "Intel Core i5-14500",
+      "score": 2116
+    },
+    {
+      "name": "AMD Ryzen AI 7 350",
+      "score": 2114
+    },
+    {
+      "name": "Intel Core i5-13500TE",
+      "score": 2112
+    },
+    {
+      "name": "Intel Core i9-11900KF",
+      "score": 2104
+    },
+    {
+      "name": "Intel Core i9-12900",
+      "score": 2104
+    },
+    {
+      "name": "AMD Ryzen 9 7940HS",
+      "score": 2102
+    },
+    {
+      "name": "Intel Core i3-14100F",
+      "score": 2102
+    },
+    {
+      "name": "Intel Core Ultra 5 225H",
+      "score": 2101
+    },
+    {
+      "name": "AMD Ryzen 5 7640HS",
+      "score": 2095
+    },
+    {
+      "name": "AMD Ryzen 9 8945HS",
+      "score": 2094
+    },
+    {
+      "name": "Intel Core i3-14100",
+      "score": 2093
+    },
+    {
+      "name": "Intel Core Ultra 7 258V",
+      "score": 2092
+    },
+    {
+      "name": "Intel Core i7-12700F",
+      "score": 2091
+    },
+    {
+      "name": "AMD Ryzen 7 7840U",
+      "score": 1742
+    },
+    {
+      "name": "AMD Ryzen 9 5950X",
+      "score": 2088
+    },
+    {
+      "name": "Intel Core i5-14400F",
+      "score": 2071
+    },
+    {
+      "name": "AMD Ryzen 7 5800X",
+      "score": 2062
+    },
+    {
+      "name": "AMD Ryzen 7 7840HS",
+      "score": 2062
+    },
+    {
+      "name": "Intel Core i5-13500T",
+      "score": 2062
+    },
+    {
+      "name": "AMD Ryzen 9 5900X",
+      "score": 2056
+    },
+    {
+      "name": "Intel Core i5-13400",
+      "score": 2048
+    },
+    {
+      "name": "Intel Core i7-12700T",
+      "score": 2045
+    },
+    {
+      "name": "Intel Core i3-13100F",
+      "score": 2044
+    },
+    {
+      "name": "Intel Core i5-14500HX",
+      "score": 2037
+    },
+    {
+      "name": "AMD Ryzen 7 5700X",
+      "score": 2034
+    },
+    {
+      "name": "AMD Ryzen 7 8845HS",
+      "score": 2034
+    },
+    {
+      "name": "Intel Core Ultra 7 256V",
+      "score": 2032
+    },
+    {
+      "name": "Intel Core i9-11900F",
+      "score": 2032
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5955WX",
+      "score": 2031
+    },
+    {
+      "name": "Intel Core i5-11600KF",
+      "score": 2025
+    },
+    {
+      "name": "Intel Core i5-14400",
+      "score": 2019
+    },
+    {
+      "name": "AMD Ryzen 9 5900",
+      "score": 2011
+    },
+    {
+      "name": "AMD Ryzen 7 5800X3D",
+      "score": 2010
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5945WX",
+      "score": 2004
+    },
+    {
+      "name": "Intel Core i7-11700KF",
+      "score": 2000
+    },
+    {
+      "name": "AMD Ryzen 5 5600X",
+      "score": 1997
+    },
+    {
+      "name": "Intel Core i5-12600",
+      "score": 1990
+    },
+    {
+      "name": "Intel Core i5-13400F",
+      "score": 1988
+    },
+    {
+      "name": "Intel Core i3-13100",
+      "score": 1987
+    },
+    {
+      "name": "Intel Core i7-11700K",
+      "score": 1984
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 7640HS",
+      "score": 1984
+    },
+    {
+      "name": "AMD Ryzen Z1 Extreme",
+      "score": 1965
+    },
+    {
+      "name": "AMD Ryzen 5 5600X3D",
+      "score": 1959
+    },
+    {
+      "name": "Intel Core i5-11600K",
+      "score": 1956
+    },
+    {
+      "name": "Intel Core i5-12400F",
+      "score": 1955
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5975WX",
+      "score": 1955
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5965WX",
+      "score": 1949
+    },
+    {
+      "name": "Intel Core i3-12100F",
+      "score": 1943
+    },
+    {
+      "name": "AMD Ryzen Z1",
+      "score": 1940
+    },
+    {
+      "name": "AMD Ryzen 7 8840U",
+      "score": 1939
+    },
+    {
+      "name": "Intel Core Ultra 5 226V",
+      "score": 1934
+    },
+    {
+      "name": "AMD Ryzen 5 5600",
+      "score": 1933
+    },
+    {
+      "name": "Intel Core i5-13400T",
+      "score": 1923
+    },
+    {
+      "name": "AMD Ryzen 5 8640HS",
+      "score": 1923
+    },
+    {
+      "name": "Intel Core i5-12500T",
+      "score": 1915
+    },
+    {
+      "name": "Intel Core i5-12500",
+      "score": 1913
+    },
+    {
+      "name": "Intel Core i9-11900",
+      "score": 1912
+    },
+    {
+      "name": "AMD Ryzen 9 PRO 6950H",
+      "score": 1911
+    },
+    {
+      "name": "Intel Core i3-12100",
+      "score": 1899
+    },
+    {
+      "name": "Intel Core i3-13100T",
+      "score": 1898
+    },
+    {
+      "name": "AMD Ryzen 7 5800",
+      "score": 1895
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 7540U",
+      "score": 1889
+    },
+    {
+      "name": "Intel Core i7-11700F",
+      "score": 1888
+    },
+    {
+      "name": "AMD Ryzen 7 5700G",
+      "score": 1885
+    },
+    {
+      "name": "AMD Ryzen 5 5600GT",
+      "score": 1882
+    },
+    {
+      "name": "AMD Ryzen 9 6900HX",
+      "score": 1881
+    },
+    {
+      "name": "Intel Core i5-12400",
+      "score": 1880
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 215",
+      "score": 1878
+    },
+    {
+      "name": "AMD Ryzen 7 5700",
+      "score": 1876
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 7840HS",
+      "score": 1873
+    },
+    {
+      "name": "Intel Core i7-11700",
+      "score": 1866
+    },
+    {
+      "name": "Intel Core Ultra 9 185H",
+      "score": 1866
+    },
+    {
+      "name": "AMD Ryzen 5 8640U",
+      "score": 1863
+    },
+    {
+      "name": "Intel Core i5-12400T",
+      "score": 1861
+    },
+    {
+      "name": "AMD Ryzen 9 PRO 7940HS",
+      "score": 1861
+    },
+    {
+      "name": "Intel Core i3-12100T",
+      "score": 1843
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 5650GE",
+      "score": 1842
+    },
+    {
+      "name": "AMD Ryzen 5 7640U",
+      "score": 1841
+    },
+    {
+      "name": "AMD Ryzen 7 5700X3D",
+      "score": 1838
+    },
+    {
+      "name": "AMD Ryzen 5 5600GE",
+      "score": 1835
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 7840U",
+      "score": 1829
+    },
+    {
+      "name": "AMD Ryzen 5 220",
+      "score": 1829
+    },
+    {
+      "name": "AMD Ryzen 5 5600G",
+      "score": 1822
+    },
+    {
+      "name": "AMD Ryzen 7 8840HS",
+      "score": 1810
+    },
+    {
+      "name": "AMD Ryzen 9 5980HX",
+      "score": 1809
+    },
+    {
+      "name": "Intel Core 7 150U",
+      "score": 1802
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 5650G",
+      "score": 1796
+    },
+    {
+      "name": "Intel Core i5-11500",
+      "score": 1791
+    },
+    {
+      "name": "Intel Core 5 120U",
+      "score": 1787
+    },
+    {
+      "name": "AMD Ryzen 9 5900HX",
+      "score": 1786
+    },
+    {
+      "name": "Intel Core i7-11700T",
+      "score": 1786
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 250",
+      "score": 1773
+    },
+    {
+      "name": "Intel Core i9-9900KS",
+      "score": 1768
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5995WX",
+      "score": 1767
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 6650H",
+      "score": 1756
+    },
+    {
+      "name": "AMD Ryzen 5 5500",
+      "score": 1754
+    },
+    {
+      "name": "Intel Core i5-11400",
+      "score": 1753
+    },
+    {
+      "name": "Intel Core i5-11400F",
+      "score": 1746
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 6850H",
+      "score": 1744
+    },
+    {
+      "name": "AMD Ryzen 7 6800H",
+      "score": 1736
+    },
+    {
+      "name": "AMD Ryzen 5 7535U",
+      "score": 1732
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 5750G",
+      "score": 1728
+    },
+    {
+      "name": "AMD Ryzen 7 7735HS",
+      "score": 1725
+    },
+    {
+      "name": "Intel Core i9-10850K",
+      "score": 1724
+    },
+    {
+      "name": "Intel Core i9-10900F",
+      "score": 1720
+    },
+    {
+      "name": "AMD Ryzen 9 3900",
+      "score": 1719
+    },
+    {
+      "name": "Intel Core i9-10900K",
+      "score": 1716
+    },
+    {
+      "name": "Intel Core i5-11600",
+      "score": 1716
+    },
+    {
+      "name": "AMD Ryzen 7 6800HS",
+      "score": 1712
+    },
+    {
+      "name": "Intel Core i9-10900KF",
+      "score": 1709
+    },
+    {
+      "name": "Intel Core i7-9700KF",
+      "score": 1698
+    },
+    {
+      "name": "Intel Core i9-9900KF",
+      "score": 1696
+    },
+    {
+      "name": "Intel Core i7-11800H",
+      "score": 1687
+    },
+    {
+      "name": "Intel Core i7-10700K",
+      "score": 1686
+    },
+    {
+      "name": "AMD Ryzen 7 6800U",
+      "score": 1683
+    },
+    {
+      "name": "Intel Core i9-9900K",
+      "score": 1674
+    },
+    {
+      "name": "Intel Core i7-11850H",
+      "score": 1672
+    },
+    {
+      "name": "Intel Core i9-9900",
+      "score": 1671
+    },
+    {
+      "name": "AMD Ryzen 9 6900HS",
+      "score": 1671
+    },
+    {
+      "name": "Intel Core Ultra 5 135U",
+      "score": 1670
+    },
+    {
+      "name": "Intel Core i7-8086K",
+      "score": 1666
+    },
+    {
+      "name": "Intel Core i7-11600H",
+      "score": 1661
+    },
+    {
+      "name": "AMD Ryzen 7 9850X3D",
+      "score": 3134
+    },
+    {
+      "name": "AMD Ryzen 9 9950X",
+      "score": 3069
+    },
+    {
+      "name": "AMD Ryzen 9 9950X3D",
+      "score": 3053
+    }
+  ],
+  "gpuPeers": [
+    {
+      "name": "Apple M5 Ultra",
+      "score": 206725
+    },
+    {
+      "name": "Apple M5 Max",
+      "score": 145061
+    },
+    {
+      "name": "Apple M3 Ultra",
+      "score": 131758
+    },
+    {
+      "name": "Apple M2 Ultra",
+      "score": 118221
+    },
+    {
+      "name": "Apple M4 Max",
+      "score": 111679
+    },
+    {
+      "name": "Apple M1 Ultra",
+      "score": 95929
+    },
+    {
+      "name": "Apple M3 Max",
+      "score": 90100
+    },
+    {
+      "name": "Apple M5 Pro",
+      "score": 83436
+    },
+    {
+      "name": "Apple M2 Max",
+      "score": 80654
+    },
+    {
+      "name": "Apple M1 Max",
+      "score": 63810
+    },
+    {
+      "name": "Apple M4 Pro",
+      "score": 63712
+    },
+    {
+      "name": "Apple M6",
+      "score": 57471
+    },
+    {
+      "name": "Apple M2 Pro",
+      "score": 45605
+    },
+    {
+      "name": "Apple M3 Pro",
+      "score": 45565
+    },
+    {
+      "name": "Apple M5",
+      "score": 43191
+    },
+    {
+      "name": "Apple M1 Pro",
+      "score": 37362
+    },
+    {
+      "name": "Apple M4",
+      "score": 32097
+    },
+    {
+      "name": "Apple M3",
+      "score": 27482
+    },
+    {
+      "name": "Apple M2",
+      "score": 23867
+    },
+    {
+      "name": "Apple M1",
+      "score": 17132
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "score": 211412
+    },
+    {
+      "name": "AMD Radeon RX 6800",
+      "score": 143896
+    },
+    {
+      "name": "AMD Radeon RX 9070 XT (radeonsi, gfx1201, ACO, DRM 3.64, 6.18.20-1-cachyos-lts)",
+      "score": 133364
+    },
+    {
+      "name": "AMD Radeon RX 9070 XT (radeonsi, gfx1201, ACO, DRM 3.64, 7.1.5-1-cachyos)",
+      "score": 118140
+    },
+    {
+      "name": "AMD Radeon RX 7900 XT (radeonsi, navi31, ACO, DRM 3.64, 7.1.5-1-cachyos)",
+      "score": 110770
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2080",
+      "score": 96006
+    },
+    {
+      "name": "AMD Radeon RX 6800M",
+      "score": 89993
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2080 with Max-Q Design",
+      "score": 83778
+    },
+    {
+      "name": "AMD Radeon RX 6600 XT",
+      "score": 80546
+    },
+    {
+      "name": "AMD Radeon RX 7600M",
+      "score": 63775
+    },
+    {
+      "name": "AMD Radeon RX 6900 XTXH Compute Engine",
+      "score": 59414
+    },
+    {
+      "name": "AMD Radeon RX 5600 Compute Engine",
+      "score": 45640
+    },
+    {
+      "name": "AMD Radeon RX 590 Compute Engine",
+      "score": 43079
+    },
+    {
+      "name": "AMD Radeon RX 9070 XT (radeonsi, gfx1201, ACO, DRM 3.64, 7.3.5-2-cachyos)",
+      "score": 37002
+    },
+    {
+      "name": "AMD Radeon RX 580 Series (radeonsi, polaris10, ACO, DRM 3.64, 7.0.0-28-generic)",
+      "score": 32146
+    },
+    {
+      "name": "AMD Radeon RX 470 Compute Engine",
+      "score": 27822
+    },
+    {
+      "name": "AMD Radeon RX 580 Series (radeonsi, polaris10, ACO, DRM 3.64, 7.0.8-1-cachyos)",
+      "score": 23824
+    },
+    {
+      "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU (NVMTL over NVIDIA GeForce RTX 5070 Ti Laptop GPU (NVK GB205-B))",
+      "score": 17155
+    }
+  ],
+  "multiPeers": [
+    {
+      "name": "AMD Ryzen Threadripper PRO 9985WX s",
+      "score": 43049
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7995WX",
+      "score": 42007
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9980X",
+      "score": 40253
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7980X",
+      "score": 37634
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9995WX",
+      "score": 37210
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9970X",
+      "score": 36088
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9975WX",
+      "score": 35446
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7970X",
+      "score": 35133
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9965WX",
+      "score": 32493
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9960X",
+      "score": 31770
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7975WX",
+      "score": 31767
+    },
+    {
+      "name": "AMD Ryzen 9 9950X3D2",
+      "score": 28135
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7960X",
+      "score": 27955
+    },
+    {
+      "name": "Intel Core Ultra 7 270K Plus",
+      "score": 27198
+    },
+    {
+      "name": "AMD Ryzen 9 9950X3D",
+      "score": 26387
+    },
+    {
+      "name": "Intel Core i9-14900KS",
+      "score": 26295
+    },
+    {
+      "name": "AMD Ryzen 9 9950X",
+      "score": 26137
+    },
+    {
+      "name": "Intel Core Ultra 9 285K",
+      "score": 25619
+    },
+    {
+      "name": "Intel Core i9-13900KS",
+      "score": 24544
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5975WX",
+      "score": 23587
+    },
+    {
+      "name": "Intel Core Ultra 7 265K",
+      "score": 23519
+    },
+    {
+      "name": "Intel Core Ultra 7 265KF",
+      "score": 23234
+    },
+    {
+      "name": "Intel Core i9-14900KF",
+      "score": 22935
+    },
+    {
+      "name": "AMD Ryzen 9 7950X",
+      "score": 22622
+    },
+    {
+      "name": "Intel Core i9-13900K",
+      "score": 22527
+    },
+    {
+      "name": "AMD Ryzen 9 9900X",
+      "score": 22295
+    },
+    {
+      "name": "AMD Ryzen 9 7950X3D",
+      "score": 22196
+    },
+    {
+      "name": "Intel Core i9-14900K",
+      "score": 22031
+    },
+    {
+      "name": "Intel Core Ultra 5 250K Plus",
+      "score": 21482
+    },
+    {
+      "name": "Intel Core i7-14700KF",
+      "score": 21399
+    },
+    {
+      "name": "Intel Core i9-13900KF",
+      "score": 21285
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9955WX",
+      "score": 21227
+    },
+    {
+      "name": "AMD Ryzen AI Max+ 395",
+      "score": 21140
+    },
+    {
+      "name": "AMD Ryzen 9 9900X3D",
+      "score": 20915
+    },
+    {
+      "name": "Intel Core i7-14700K",
+      "score": 20784
+    },
+    {
+      "name": "Intel Core Ultra 9 275HX",
+      "score": 20619
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5995WX",
+      "score": 20598
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7945WX",
+      "score": 20594
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5955WX",
+      "score": 20166
+    },
+    {
+      "name": "AMD Ryzen AI Max+ PRO 395",
+      "score": 20135
+    },
+    {
+      "name": "Intel Core i9-13900F",
+      "score": 20105
+    },
+    {
+      "name": "AMD Ryzen AI Max+ 392",
+      "score": 20061
+    },
+    {
+      "name": "AMD Ryzen 9 7945HX3D",
+      "score": 19906
+    },
+    {
+      "name": "Intel Core i9-14900F",
+      "score": 19724
+    },
+    {
+      "name": "AMD Ryzen 7 9850X3D",
+      "score": 19526
+    },
+    {
+      "name": "AMD Ryzen 9 7900X3D",
+      "score": 19403
+    },
+    {
+      "name": "Intel Core i7-13700K",
+      "score": 19274
+    },
+    {
+      "name": "AMD Ryzen 9 7900X",
+      "score": 19268
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5965WX",
+      "score": 18959
+    },
+    {
+      "name": "AMD Ryzen 7 9800X3D",
+      "score": 18712
+    },
+    {
+      "name": "AMD Ryzen 9 7945HX",
+      "score": 18644
+    },
+    {
+      "name": "Intel Core i7-13700KF",
+      "score": 18585
+    },
+    {
+      "name": "AMD Ryzen 9 7900",
+      "score": 18543
+    },
+    {
+      "name": "AMD Ryzen AI Max PRO 390",
+      "score": 18541
+    },
+    {
+      "name": "Intel Core i9-13900",
+      "score": 18514
+    },
+    {
+      "name": "Intel Core i9-14900",
+      "score": 18101
+    },
+    {
+      "name": "Intel Core i7-14700F",
+      "score": 17913
+    },
+    {
+      "name": "Intel Core i9-12900KS",
+      "score": 17653
+    },
+    {
+      "name": "AMD Ryzen 7 9700X",
+      "score": 17633
+    },
+    {
+      "name": "AMD Ryzen AI Max 390",
+      "score": 17142
+    },
+    {
+      "name": "Intel Core i5-14600KF",
+      "score": 17141
+    },
+    {
+      "name": "Intel Core i5-14600K",
+      "score": 17073
+    },
+    {
+      "name": "Intel Core i7-14700",
+      "score": 16953
+    },
+    {
+      "name": "Intel Core i9-14900HX",
+      "score": 16944
+    },
+    {
+      "name": "Intel Core i9-12900K",
+      "score": 16537
+    },
+    {
+      "name": "Intel Core i5-13600KF",
+      "score": 16482
+    },
+    {
+      "name": "AMD Ryzen AI 9 HX 375",
+      "score": 16031
+    },
+    {
+      "name": "Intel Core i5-13600K",
+      "score": 16022
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5945WX",
+      "score": 15868
+    },
+    {
+      "name": "Intel Core i7-13700",
+      "score": 15827
+    },
+    {
+      "name": "AMD Ryzen 7 7800X3D",
+      "score": 15599
+    },
+    {
+      "name": "Intel Core i7-13700F",
+      "score": 15515
+    },
+    {
+      "name": "Intel Core i9-12900KF",
+      "score": 15512
+    },
+    {
+      "name": "AMD Ryzen 9 7845HX",
+      "score": 15485
+    },
+    {
+      "name": "AMD Ryzen 9 5950X",
+      "score": 15363
+    },
+    {
+      "name": "Intel Core i9-12900F",
+      "score": 15253
+    },
+    {
+      "name": "AMD Ryzen 7 7700",
+      "score": 15228
+    },
+    {
+      "name": "Intel Core i7-12700K",
+      "score": 15113
+    },
+    {
+      "name": "AMD Ryzen AI 9 HX 370",
+      "score": 15102
+    },
+    {
+      "name": "AMD Ryzen 7 7700X",
+      "score": 15056
+    },
+    {
+      "name": "Intel Core Ultra 9 285H",
+      "score": 15008
+    },
+    {
+      "name": "Intel Core i7-14700HX",
+      "score": 14457
+    },
+    {
+      "name": "AMD Ryzen AI Max+ 388",
+      "score": 14400
+    },
+    {
+      "name": "AMD Ryzen 5 9600X",
+      "score": 14320
+    },
+    {
+      "name": "Intel Core i7-12700KF",
+      "score": 14117
+    },
+    {
+      "name": "Intel Core i9-12900",
+      "score": 13967
+    },
+    {
+      "name": "Intel Core i5-14600",
+      "score": 13942
+    },
+    {
+      "name": "AMD Ryzen AI Max 385",
+      "score": 13821
+    },
+    {
+      "name": "Intel Core i5-13600",
+      "score": 13820
+    },
+    {
+      "name": "AMD Ryzen 9 5900X",
+      "score": 13817
+    },
+    {
+      "name": "Intel Core i7-14650HX",
+      "score": 13726
+    },
+    {
+      "name": "AMD Ryzen 5 9600",
+      "score": 13726
+    },
+    {
+      "name": "AMD Ryzen 7 8700G",
+      "score": 13688
+    },
+    {
+      "name": "Intel Core i5-13500",
+      "score": 13684
+    },
+    {
+      "name": "AMD Ryzen 7 7745HX",
+      "score": 13666
+    },
+    {
+      "name": "AMD Ryzen 5 7600X",
+      "score": 13590
+    },
+    {
+      "name": "AMD Ryzen 7 8700F",
+      "score": 13555
+    },
+    {
+      "name": "Intel Core Ultra 7 255H",
+      "score": 13436
+    },
+    {
+      "name": "AMD Ryzen AI 9 365",
+      "score": 13287
+    },
+    {
+      "name": "Intel Core i9-11900K",
+      "score": 13207
+    },
+    {
+      "name": "AMD Ryzen 5 7600",
+      "score": 12893
+    },
+    {
+      "name": "Intel Core i5-12600K",
+      "score": 12888
+    },
+    {
+      "name": "Intel Core i7-12700F",
+      "score": 12689
+    },
+    {
+      "name": "Intel Core i5-13500TE",
+      "score": 12659
+    },
+    {
+      "name": "Intel Core i7-13700T",
+      "score": 12641
+    },
+    {
+      "name": "AMD Ryzen 5 7500F",
+      "score": 12462
+    },
+    {
+      "name": "Intel Core i5-14500",
+      "score": 12381
+    },
+    {
+      "name": "AMD Ryzen 9 PRO 7940HS",
+      "score": 12280
+    },
+    {
+      "name": "AMD Ryzen 9 8945HS",
+      "score": 12162
+    },
+    {
+      "name": "Intel Core i5-13500E",
+      "score": 12158
+    },
+    {
+      "name": "Intel Core i5-12600KF",
+      "score": 12110
+    },
+    {
+      "name": "AMD Ryzen 9 7940HS",
+      "score": 12074
+    },
+    {
+      "name": "AMD Ryzen 9 3900",
+      "score": 12069
+    },
+    {
+      "name": "AMD Ryzen 9 5900",
+      "score": 11986
+    },
+    {
+      "name": "AMD Ryzen 7 7840HS",
+      "score": 11975
+    },
+    {
+      "name": "AMD Ryzen 7 5800X3D",
+      "score": 11744
+    },
+    {
+      "name": "Intel Core Ultra 9 185H",
+      "score": 11673
+    },
+    {
+      "name": "AMD Ryzen 7 8845HS",
+      "score": 11660
+    },
+    {
+      "name": "AMD Ryzen AI Max PRO 380",
+      "score": 11449
+    },
+    {
+      "name": "Intel Core i5-14400F",
+      "score": 11431
+    },
+    {
+      "name": "Intel Core Ultra 5 225H",
+      "score": 11430
+    },
+    {
+      "name": "Intel Core i5-14500HX",
+      "score": 11359
+    },
+    {
+      "name": "AMD Ryzen AI 7 350",
+      "score": 11330
+    },
+    {
+      "name": "AMD Ryzen 7 7840U",
+      "score": 9257
+    },
+    {
+      "name": "AMD Ryzen 7 5800X",
+      "score": 11272
+    },
+    {
+      "name": "Intel Core i5-13400",
+      "score": 11225
+    },
+    {
+      "name": "Intel Core i7-11700KF",
+      "score": 11035
+    },
+    {
+      "name": "Intel Core i9-11900F",
+      "score": 11031
+    },
+    {
+      "name": "Intel Core i5-13400F",
+      "score": 11023
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 7840HS",
+      "score": 11019
+    },
+    {
+      "name": "AMD Ryzen 7 5700X3D",
+      "score": 10987
+    },
+    {
+      "name": "Intel Core i9-11900KF",
+      "score": 10965
+    },
+    {
+      "name": "AMD Ryzen 7 5700X",
+      "score": 10849
+    },
+    {
+      "name": "Intel Core i5-14400",
+      "score": 10829
+    },
+    {
+      "name": "AMD Ryzen Z1 Extreme",
+      "score": 10779
+    },
+    {
+      "name": "Intel Core i9-10850K",
+      "score": 10718
+    },
+    {
+      "name": "Intel Core i7-11700K",
+      "score": 10637
+    },
+    {
+      "name": "Intel Core i5-13500T",
+      "score": 10626
+    },
+    {
+      "name": "AMD Ryzen 9 PRO 6950H",
+      "score": 10568
+    },
+    {
+      "name": "Intel Core i9-10900KF",
+      "score": 10493
+    },
+    {
+      "name": "Intel Core i9-10900K",
+      "score": 10482
+    },
+    {
+      "name": "Intel Core i5-14500T",
+      "score": 10303
+    },
+    {
+      "name": "Intel Core i9-9900KS",
+      "score": 10301
+    },
+    {
+      "name": "AMD Ryzen 5 7640HS",
+      "score": 10252
+    },
+    {
+      "name": "AMD Ryzen 9 6900HX",
+      "score": 10019
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 7640HS",
+      "score": 9977
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 6850H",
+      "score": 9954
+    },
+    {
+      "name": "AMD Ryzen 7 5700G",
+      "score": 9875
+    },
+    {
+      "name": "Intel Core i9-10900F",
+      "score": 9867
+    },
+    {
+      "name": "Intel Core i9-11900",
+      "score": 9760
+    },
+    {
+      "name": "AMD Ryzen 7 8840U",
+      "score": 9759
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 250",
+      "score": 9731
+    },
+    {
+      "name": "AMD Ryzen 5 5600X3D",
+      "score": 9711
+    },
+    {
+      "name": "Intel Core i7-12700T",
+      "score": 9686
+    },
+    {
+      "name": "AMD Ryzen 7 5700",
+      "score": 9677
+    },
+    {
+      "name": "Intel Core i5-12600",
+      "score": 9565
+    },
+    {
+      "name": "AMD Ryzen 7 5800",
+      "score": 9480
+    },
+    {
+      "name": "Intel Core Ultra 7 268V",
+      "score": 9452
+    },
+    {
+      "name": "Intel Core i5-13400T",
+      "score": 9450
+    },
+    {
+      "name": "AMD Ryzen 7 8840HS",
+      "score": 9438
+    },
+    {
+      "name": "AMD Ryzen 7 6800HS",
+      "score": 9371
+    },
+    {
+      "name": "Intel Core i9-9900KF",
+      "score": 9361
+    },
+    {
+      "name": "Intel Core i5-11600KF",
+      "score": 9358
+    },
+    {
+      "name": "AMD Ryzen 7 6800H",
+      "score": 9355
+    },
+    {
+      "name": "Intel Core i5-12400F",
+      "score": 9354
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 7840U",
+      "score": 9326
+    },
+    {
+      "name": "Intel Core i5-14600T",
+      "score": 9317
+    },
+    {
+      "name": "Intel Core Ultra 7 258V",
+      "score": 9254
+    },
+    {
+      "name": "Intel Core i7-10700K",
+      "score": 9196
+    },
+    {
+      "name": "AMD Ryzen 9 6900HS",
+      "score": 9194
+    },
+    {
+      "name": "AMD Ryzen 5 5600X",
+      "score": 9184
+    },
+    {
+      "name": "Intel Core i7-11700F",
+      "score": 9167
+    },
+    {
+      "name": "Intel Core i9-9900K",
+      "score": 9134
+    },
+    {
+      "name": "AMD Ryzen 5 5600",
+      "score": 9117
+    },
+    {
+      "name": "AMD Ryzen AI 5 340 w/ Radeon 840M",
+      "score": 9096
+    },
+    {
+      "name": "Intel Core i5-11600K",
+      "score": 9068
+    },
+    {
+      "name": "Intel Core Ultra 7 256V",
+      "score": 9015
+    },
+    {
+      "name": "Intel Core i7-11700",
+      "score": 8997
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 5750G",
+      "score": 8880
+    },
+    {
+      "name": "AMD Ryzen 9 5980HX",
+      "score": 8768
+    },
+    {
+      "name": "Intel Core Ultra 5 226V",
+      "score": 8696
+    },
+    {
+      "name": "AMD Ryzen 9 5900HX",
+      "score": 8681
+    },
+    {
+      "name": "AMD Ryzen 5 7640U",
+      "score": 8613
+    },
+    {
+      "name": "AMD Ryzen 5 8640U",
+      "score": 8567
+    },
+    {
+      "name": "Intel Core i5-12400",
+      "score": 8528
+    },
+    {
+      "name": "AMD Ryzen 5 5600G",
+      "score": 8388
+    },
+    {
+      "name": "Intel Core i5-12500",
+      "score": 8369
+    },
+    {
+      "name": "AMD Ryzen 7 6800U",
+      "score": 8349
+    },
+    {
+      "name": "AMD Ryzen 7 7735HS",
+      "score": 8289
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 5650G",
+      "score": 8248
+    },
+    {
+      "name": "AMD Ryzen 5 5600GT",
+      "score": 8236
+    },
+    {
+      "name": "Intel Core i7-9700KF",
+      "score": 8219
+    },
+    {
+      "name": "AMD Ryzen 5 5500",
+      "score": 8203
+    },
+    {
+      "name": "AMD Ryzen 5 8640HS",
+      "score": 8179
+    },
+    {
+      "name": "Intel Core i9-9900",
+      "score": 8090
+    },
+    {
+      "name": "Intel Core i7-11800H",
+      "score": 8022
+    },
+    {
+      "name": "Intel Core i5-12500T",
+      "score": 7996
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 6650H",
+      "score": 7978
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 7540U",
+      "score": 7977
+    },
+    {
+      "name": "Intel Core Ultra 5 135U",
+      "score": 7970
+    },
+    {
+      "name": "AMD Ryzen Z1",
+      "score": 7969
+    },
+    {
+      "name": "Intel Core i5-11400F",
+      "score": 7875
+    },
+    {
+      "name": "Intel Core i3-14100F",
+      "score": 7857
+    },
+    {
+      "name": "Intel Core i7-11850H",
+      "score": 7724
+    },
+    {
+      "name": "Intel Core i7-8086K",
+      "score": 7711
+    },
+    {
+      "name": "Intel Core i3-13100F",
+      "score": 7648
+    },
+    {
+      "name": "Intel Core i5-12400T",
+      "score": 7594
+    },
+    {
+      "name": "Intel Core i5-11400",
+      "score": 7573
+    },
+    {
+      "name": "Intel Core i5-11500",
+      "score": 7515
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 5650GE",
+      "score": 7402
+    },
+    {
+      "name": "AMD Ryzen 5 5600GE",
+      "score": 7382
+    },
+    {
+      "name": "Intel Core i3-13100",
+      "score": 7303
+    },
+    {
+      "name": "AMD Ryzen 5 220",
+      "score": 7263
+    },
+    {
+      "name": "Intel Core i3-12100F",
+      "score": 7258
+    },
+    {
+      "name": "Intel Core i7-11700T",
+      "score": 7244
+    },
+    {
+      "name": "Intel Core i5-11600",
+      "score": 7221
+    },
+    {
+      "name": "Intel Core i3-14100",
+      "score": 7217
+    },
+    {
+      "name": "Intel Core i7-11600H",
+      "score": 6948
+    },
+    {
+      "name": "Intel Core i3-12100T",
+      "score": 6793
+    },
+    {
+      "name": "Intel Core i3-12100",
+      "score": 6769
+    },
+    {
+      "name": "AMD Ryzen 5 7535U",
+      "score": 6700
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 215",
+      "score": 6691
+    },
+    {
+      "name": "Intel Core i3-13100T",
+      "score": 6594
+    },
+    {
+      "name": "Intel Core 7 150U",
+      "score": 6478
+    },
+    {
+      "name": "Intel Core 5 120U",
+      "score": 6263
+    }
+  ],
+  "mobileGPU": [
+    {
+      "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "score": 200248
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "score": 181065
+    },
+    {
+      "name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "score": 180812
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "score": 161015
+    },
+    {
+      "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "score": 139287
+    },
+    {
+      "name": "AMD Radeon RX 7800M",
+      "score": 120778
+    },
+    {
+      "name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "score": 116089
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3080 Ti Laptop GPU",
+      "score": 110109
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "score": 102629
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "score": 102404
+    },
+    {
+      "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "score": 99877
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "score": 99640
+    },
+    {
+      "name": "GeForce RTX 3070 Laptop GPU",
+      "score": 93791
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "score": 91446
+    },
+    {
+      "name": "AMD Radeon RX 6800M",
+      "score": 89993
+    },
+    {
+      "name": "AMD Radeon RX 6850M XT",
+      "score": 85040
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "score": 85000
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2080 with Max-Q Design",
+      "score": 83778
+    },
+    {
+      "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+      "score": 81970
+    },
+    {
+      "name": "GeForce RTX 2070 Super with Max-Q Design",
+      "score": 81069
+    },
+    {
+      "name": "AMD Radeon RX 6700M",
+      "score": 80999
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "score": 76485
+    },
+    {
+      "name": "AMD Radeon RX 7600M XT",
+      "score": 73533
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "score": 71363
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2070 with Max-Q Design",
+      "score": 70786
+    },
+    {
+      "name": "AMD Radeon RX 6600M",
+      "score": 65261
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2080 Super with Max-Q Design",
+      "score": 64177
+    },
+    {
+      "name": "AMD Radeon RX 6650M",
+      "score": 63929
+    },
+    {
+      "name": "AMD Radeon RX 7600M",
+      "score": 63775
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2070 Super with Max-Q Design",
+      "score": 60199
+    },
+    {
+      "name": "GeForce RTX 2060 with Max-Q Design",
+      "score": 57772
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2060 with Max-Q Design",
+      "score": 53070
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+      "score": 52213
+    },
+    {
+      "name": "GeForce GTX 1660 Ti with Max-Q Design",
+      "score": 52005
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3050 A Laptop GPU",
+      "score": 50066
+    },
+    {
+      "name": "GeForce GTX 1080 with Max-Q Design",
+      "score": 48660
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "score": 48105
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1080 with Max-Q Design",
+      "score": 45853
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "score": 45328
+    },
+    {
+      "name": "GeForce RTX 2070 with Max-Q Design",
+      "score": 44991
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1660 Ti with Max-Q Design",
+      "score": 44528
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1070 with Max-Q Design",
+      "score": 36916
+    },
+    {
+      "name": "AMD Radeon RX 6500M",
+      "score": 36828
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3050 4GB Laptop GPU",
+      "score": 36714
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1650 Ti with Max-Q Design",
+      "score": 34094
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+      "score": 29415
+    },
+    {
+      "name": "GeForce RTX 3050 Laptop GPU",
+      "score": 28785
+    },
+    {
+      "name": "GeForce GTX 1650 with Max-Q Design",
+      "score": 28522
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1060 with Max-Q Design",
+      "score": 27867
+    },
+    {
+      "name": "AMD Radeon RX 6300M",
+      "score": 26636
+    },
+    {
+      "name": "AMD Radeon 780M Graphics",
+      "score": 24318
+    },
+    {
+      "name": "NVIDIA GeForce MX570 A",
+      "score": 22317
+    },
+    {
+      "name": "AMD Radeon 760M Graphics",
+      "score": 19749
+    },
+    {
+      "name": "GeForce MX450",
+      "score": 18977
+    },
+    {
+      "name": "NVIDIA GeForce MX550",
+      "score": 18898
+    },
+    {
+      "name": "NVIDIA GeForce MX450",
+      "score": 17503
+    },
+    {
+      "name": "AMD Radeon 860M Graphics",
+      "score": 17488
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1050 Ti with Max-Q Design",
+      "score": 17444
+    },
+    {
+      "name": "AMD Radeon 680M",
+      "score": 17140
+    },
+    {
+      "name": "AMD Radeon 890M Graphics",
+      "score": 16509
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1050 with Max-Q Design",
+      "score": 15799
+    },
+    {
+      "name": "AMD Radeon 740M Graphics",
+      "score": 12067
+    },
+    {
+      "name": "NVIDIA GeForce MX350",
+      "score": 10294
+    },
+    {
+      "name": "NVIDIA GeForce MX150",
+      "score": 8612
+    },
+    {
+      "name": "GeForce MX150",
+      "score": 8610
+    },
+    {
+      "name": "NVIDIA GeForce MX250",
+      "score": 8186
+    },
+    {
+      "name": "NVIDIA GeForce MX330",
+      "score": 7826
+    },
+    {
+      "name": "GeForce MX230",
+      "score": 6481
+    },
+    {
+      "name": "NVIDIA GeForce MX130",
+      "score": 6313
+    },
+    {
+      "name": "GeForce MX250",
+      "score": 6239
+    },
+    {
+      "name": "AMD Radeon 820M Graphics",
+      "score": 6230
+    },
+    {
+      "name": "NVIDIA GeForce MX230",
+      "score": 6153
+    },
+    {
+      "name": "GeForce MX130",
+      "score": 5666
+    },
+    {
+      "name": "GeForce MX110",
+      "score": 3994
+    },
+    {
+      "name": "NVIDIA GeForce MX110",
+      "score": 3879
+    }
+  ]
+}
