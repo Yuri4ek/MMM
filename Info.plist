@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>app.mmm.monitor</string>
+<key>CFBundleExecutable</key><string>MMM</string>
+<key>CFBundleName</key><string>MMM</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.3.2</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleIconFile</key><string>MMM</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSCameraUsageDescription</key><string>MMM показывает изображение с камеры во время выбранной проверки.</string>
+<key>NSMicrophoneUsageDescription</key><string>MMM измеряет уровень сигнала микрофона во время выбранной проверки.</string>
+</dict></plist>
